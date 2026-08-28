@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Product | BIGSNEM FURNITURES</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <a href="admin.html" class="logo">BIGSNEM <span>ADMIN</span></a>
+      <a href="admin.html" class="btn btn-outline" style="padding: 0.4rem 1rem; font-size: 0.85rem;">Back to Dashboard</a>
+    </nav>
+  </header>
+
+  <div class="login-wrapper" style="max-width: 600px; margin: 3rem auto;">
+    <h2>Publish New Furniture</h2>
+    <form id="postForm" class="contact-form">
+      <div class="form-group">
+        <label>Product Title</label>
+        <input type="text" id="postTitle" class="form-control" required placeholder="e.g. Royal Velvet Sofa Set">
+      </div>
+      <div class="form-group">
+        <label>Price (₦)</label>
+        <input type="number" id="postPrice" class="form-control" required placeholder="250000">
+      </div>
+      <div class="form-group">
+        <label>Category</label>
+        <select id="postCategory" class="form-control" required>
+          <option value="Sofas">Sofas</option>
+          <option value="Beds">Beds</option>
+          <option value="Chairs">Chairs</option>
+          <option value="Tables">Tables</option>
+          <option value="Wardrobes">Wardrobes</option>
+          <option value="Other Furniture">Other Furniture</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Description</label>
+        <textarea id="postDescription" class="form-control" required placeholder="Describe the material, dimensions, and comfort..."></textarea>
+      </div>
+      <div class="form-group">
+        <label>Main Image URL</label>
+        <input type="url" id="postImage" class="form-control" required placeholder="https://images.unsplash.com/...">
+      </div>
+      <div class="form-group">
+        <label>Additional Image URLs (Comma separated)</label>
+        <input type="text" id="postImages" class="form-control" placeholder="url1, url2, url3">
+      </div>
+      <div class="form-group">
+        <label>Availability</label>
+        <select id="postAvailability" class="form-control">
+          <option value="In Stock">In Stock</option>
+          <option value="Out of Stock">Out of Stock</option>
+        </select>
+      </div>
+      <div class="form-group" style="flex-direction: row; align-items: center; gap: 0.5rem;">
+        <input type="checkbox" id="postFeatured" style="width: 18px; height: 18px; accent-color: var(--accent-gold);">
+        <label for="postFeatured" style="margin: 0; cursor: pointer;">Feature on Homepage</label>
+      </div>
+      <button type="submit" class="btn btn-gold" style="width: 100%; margin-top: 1rem;">Publish Product</button>
+      <p id="postStatus" style="font-size: 0.85rem; margin-top: 1rem; text-align: center; color: var(--success);"></p>
+    </form>
+  </div>
+
+  <script type="module" src="js/post-item.js"></script>
+</body>
+</html>

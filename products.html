@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Products | BIGSNEM FURNITURES</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">BIGSNEM <span>FURNITURES</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html" class="active">Products</a></li>
+        <li><a href="index.html#categories">Categories</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li><a href="login.html">Admin</a></li>
+      </ul>
+      <div class="nav-icons">
+        <button id="searchOpenBtn" aria-label="Search">🔍</button>
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="section-title" style="margin-bottom: 2rem;">
+      <h2>Our Furniture Collection</h2>
+      <p id="productCount">Loading products...</p>
+    </div>
+
+    <!-- Filters & Sort Bar -->
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; flex-wrap: wrap; gap: 1rem;">
+      <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;" id="categoryFilters">
+        <button class="btn btn-outline active-filter" data-category="All" style="padding: 0.5rem 1rem; font-size: 0.85rem;">All</button>
+        <button class="btn btn-outline" data-category="Sofas" style="padding: 0.5rem 1rem; font-size: 0.85rem;">Sofas</button>
+        <button class="btn btn-outline" data-category="Beds" style="padding: 0.5rem 1rem; font-size: 0.85rem;">Beds</button>
+        <button class="btn btn-outline" data-category="Chairs" style="padding: 0.5rem 1rem; font-size: 0.85rem;">Chairs</button>
+        <button class="btn btn-outline" data-category="Tables" style="padding: 0.5rem 1rem; font-size: 0.85rem;">Tables</button>
+        <button class="btn btn-outline" data-category="Wardrobes" style="padding: 0.5rem 1rem; font-size: 0.85rem;">Wardrobes</button>
+      </div>
+      <div>
+        <select id="sortSelect" class="form-control" style="padding: 0.5rem 1rem; font-size: 0.85rem;">
+          <option value="newest">Newest</option>
+          <option value="price-low">Price: Low to High</option>
+          <option value="price-high">Price: High to Low</option>
+          <option value="featured">Featured</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="products-grid" id="productsGrid">
+      <div class="skeleton skeleton-card"></div>
+      <div class="skeleton skeleton-card"></div>
+      <div class="skeleton skeleton-card"></div>
+      <div class="skeleton skeleton-card"></div>
+    </div>
+  </div>
+
+  <!-- Search Modal -->
+  <div class="search-modal" id="searchModal">
+    <div class="search-header">
+      <a href="index.html" class="logo">BIGSNEM <span>FURNITURES</span></a>
+      <button class="search-close" id="searchCloseBtn">&times;</button>
+    </div>
+    <div class="search-input-wrapper">
+      <input type="text" id="searchInput" placeholder="Search furniture...">
+    </div>
+    <div class="search-results-container" id="searchResults"></div>
+  </div>
+
+  <footer>
+    <div class="footer-bottom">
+      <p>&copy; 2026 BIGSNEM FURNITURES. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="js/products.js"></script>
+</body>
+</html>

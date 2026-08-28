@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details | BIGSNEM FURNITURES</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">BIGSNEM <span>FURNITURES</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li><a href="login.html">Admin</a></li>
+      </ul>
+      <div class="nav-icons">
+        <button id="searchOpenBtn">🔍</button>
+        <div class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <div class="container" id="productDetailContainer">
+    <div class="skeleton" style="height: 400px; width: 100%;"></div>
+  </div>
+
+  <!-- Search Modal -->
+  <div class="search-modal" id="searchModal">
+    <div class="search-header">
+      <a href="index.html" class="logo">BIGSNEM <span>FURNITURES</span></a>
+      <button class="search-close" id="searchCloseBtn">&times;</button>
+    </div>
+    <div class="search-input-wrapper">
+      <input type="text" id="searchInput" placeholder="Search furniture...">
+    </div>
+    <div class="search-results-container" id="searchResults"></div>
+  </div>
+
+  <footer>
+    <div class="footer-bottom">
+      <p>&copy; 2026 BIGSNEM FURNITURES. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="js/product.js"></script>
+</body>
+</html>

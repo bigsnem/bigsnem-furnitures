@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | BIGSNEM FURNITURES</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <a href="admin.html" class="logo">BIGSNEM <span>ADMIN</span></a>
+      <div style="display: flex; gap: 1rem; align-items: center;">
+        <a href="post-item.html" class="btn btn-gold" style="padding: 0.5rem 1rem; font-size: 0.85rem;">+ Add Product</a>
+        <button id="logoutBtn" class="btn btn-outline" style="padding: 0.5rem 1rem; font-size: 0.85rem; border-color: var(--danger); color: var(--danger);">Logout</button>
+      </div>
+    </nav>
+  </header>
+
+  <div class="admin-container">
+    <div class="admin-header">
+      <h2>Dashboard Overview</h2>
+    </div>
+
+    <div class="admin-stats">
+      <div class="stat-card">
+        <h3>Total Products</h3>
+        <div class="number" id="statTotal">0</div>
+      </div>
+      <div class="stat-card">
+        <h3>Featured Products</h3>
+        <div class="number" id="statFeatured">0</div>
+      </div>
+      <div class="stat-card">
+        <h3>Available Products</h3>
+        <div class="number" id="statAvailable">0</div>
+      </div>
+      <div class="stat-card">
+        <h3>Unavailable Products</h3>
+        <div class="number" id="statUnavailable">0</div>
+      </div>
+    </div>
+
+    <div class="admin-header" style="margin-top: 3rem;">
+      <h2>Manage Products</h2>
+    </div>
+
+    <div class="admin-table-wrapper">
+      <table class="admin-table">
+        <thead>
+          <tr>
+            <th>Image</th>
+            <th>Title</th>
+            <th>Category</th>
+            <th>Price</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="adminProductsTable">
+          <tr>
+            <td colspan="6" style="text-align: center; color: var(--text-muted);">Loading products...</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script type="module" src="js/admin.js"></script>
+</body>
+</html>

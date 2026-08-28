@@ -1,89 +1,183 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Welcome to Firebase Hosting</title>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="google-site-verification" content="9gPWmVfP5o4skrRFngQgYoXm8FvgH8M9XU6bOkNHtks" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BIGSNEM FURNITURES | Premium Nigerian Furniture Brand</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
 
-    <!-- update the version number as needed -->
-    <script defer src="/__/firebase/12.18.0/firebase-app-compat.js"></script>
-    <!-- include only the Firebase features as you need -->
-    <script defer src="/__/firebase/12.18.0/firebase-auth-compat.js"></script>
-    <script defer src="/__/firebase/12.18.0/firebase-database-compat.js"></script>
-    <script defer src="/__/firebase/12.18.0/firebase-firestore-compat.js"></script>
-    <script defer src="/__/firebase/12.18.0/firebase-functions-compat.js"></script>
-    <script defer src="/__/firebase/12.18.0/firebase-messaging-compat.js"></script>
-    <script defer src="/__/firebase/12.18.0/firebase-storage-compat.js"></script>
-    <script defer src="/__/firebase/12.18.0/firebase-analytics-compat.js"></script>
-    <script defer src="/__/firebase/12.18.0/firebase-remote-config-compat.js"></script>
-    <script defer src="/__/firebase/12.18.0/firebase-performance-compat.js"></script>
-    <!-- 
-      initialize the SDK after all desired features are loaded, set useEmulator to false
-      to avoid connecting the SDK to running emulators.
-    -->
-    <script defer src="/__/firebase/init.js?useEmulator=true"></script>
+  <!-- Header -->
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">BIGSNEM <span>FURNITURES</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="login.html">Admin</a></li>
+      </ul>
+      <div class="nav-icons">
+        <button id="searchOpenBtn" aria-label="Search"><i class="fas fa-search"></i>🔍</button>
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+  </header>
 
-    <style media="screen">
-      body { background: #ECEFF1; color: rgba(0,0,0,0.87); font-family: Roboto, Helvetica, Arial, sans-serif; margin: 0; padding: 0; }
-      #message { background: white; max-width: 360px; margin: 100px auto 16px; padding: 32px 24px; border-radius: 3px; }
-      #message h2 { color: #ffa100; font-weight: bold; font-size: 16px; margin: 0 0 8px; }
-      #message h1 { font-size: 22px; font-weight: 300; color: rgba(0,0,0,0.6); margin: 0 0 16px;}
-      #message p { line-height: 140%; margin: 16px 0 24px; font-size: 14px; }
-      #message a { display: block; text-align: center; background: #039be5; text-transform: uppercase; text-decoration: none; color: white; padding: 16px; border-radius: 4px; }
-      #message, #message a { box-shadow: 0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24); }
-      #load { color: rgba(0,0,0,0.4); text-align: center; font-size: 13px; }
-      @media (max-width: 600px) {
-        body, #message { margin-top: 0; background: white; box-shadow: none; }
-        body { border-top: 16px solid #ffa100; }
-      }
-    </style>
-  </head>
-  <body>
-    <div id="message">
-      <h2>Welcome</h2>
-      <h1>Firebase Hosting Setup Complete</h1>
-      <p>You're seeing this because you've successfully setup Firebase Hosting. Now it's time to go build something extraordinary!</p>
-      <a target="_blank" href="https://firebase.google.com/docs/hosting/">Open Hosting Documentation</a>
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Transform Your Space With Beautiful Furniture</h1>
+      <p>Quality furniture designed to make your home comfortable, stylish and complete.</p>
+      <div class="hero-btns">
+        <a href="products.html" class="btn btn-gold">Shop Now</a>
+        <a href="#contact" class="btn btn-outline">Contact Us</a>
+      </div>
     </div>
-    <p id="load">Firebase SDK Loading&hellip;</p>
+  </section>
 
-    <script>
-      document.addEventListener('DOMContentLoaded', function() {
-        const loadEl = document.querySelector('#load');
-        // // 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥
-        // // The Firebase SDK is initialized and available here!
-        //
-        // firebase.auth().onAuthStateChanged(user => { });
-        // firebase.database().ref('/path/to/ref').on('value', snapshot => { });
-        // firebase.firestore().doc('/foo/bar').get().then(() => { });
-        // firebase.functions().httpsCallable('yourFunction')().then(() => { });
-        // firebase.messaging().requestPermission().then(() => { });
-        // firebase.storage().ref('/path/to/ref').getDownloadURL().then(() => { });
-        // firebase.analytics(); // call to activate
-        // firebase.analytics().logEvent('tutorial_completed');
-        // firebase.performance(); // call to activate
-        //
-        // // 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥
+  <!-- Categories Section -->
+  <section class="container" id="categories">
+    <div class="section-title">
+      <h2>Browse Categories</h2>
+      <p>Explore our wide collection categorized for your taste</p>
+    </div>
+    <div class="categories-grid">
+      <div class="category-card" onclick="location.href='products.html?category=Sofas'">
+        <div class="icon">🛋️</div>
+        <h3>Sofas</h3>
+      </div>
+      <div class="category-card" onclick="location.href='products.html?category=Beds'">
+        <div class="icon">🛏️</div>
+        <h3>Beds</h3>
+      </div>
+      <div class="category-card" onclick="location.href='products.html?category=Chairs'">
+        <div class="icon">🪑</div>
+        <h3>Chairs</h3>
+      </div>
+      <div class="category-card" onclick="location.href='products.html?category=Tables'">
+        <div class="icon">🍽️</div>
+        <h3>Tables</h3>
+      </div>
+      <div class="category-card" onclick="location.href='products.html?category=Wardrobes'">
+        <div class="icon">🚪</div>
+        <h3>Wardrobes</h3>
+      </div>
+      <div class="category-card" onclick="location.href='products.html?category=Other+Furniture'">
+        <div class="icon">🏠</div>
+        <h3>Other Furniture</h3>
+      </div>
+    </div>
+  </section>
 
-        try {
-          let app = firebase.app();
-          let features = [
-            'auth', 
-            'database', 
-            'firestore',
-            'functions',
-            'messaging', 
-            'storage', 
-            'analytics', 
-            'remoteConfig',
-            'performance',
-          ].filter(feature => typeof app[feature] === 'function');
-          loadEl.textContent = `Firebase SDK loaded with ${features.join(', ')}`;
-        } catch (e) {
-          console.error(e);
-          loadEl.textContent = 'Error loading the Firebase SDK, check the console.';
-        }
-      });
-    </script>
-  </body>
+  <!-- Featured Products Section -->
+  <section class="container">
+    <div class="section-title">
+      <h2>Featured Collection</h2>
+      <p>Handpicked masterpieces for modern spaces</p>
+    </div>
+    <div class="products-grid" id="featuredProductsGrid">
+      <!-- Skeletons shown initially -->
+      <div class="skeleton skeleton-card"></div>
+      <div class="skeleton skeleton-card"></div>
+      <div class="skeleton skeleton-card"></div>
+      <div class="skeleton skeleton-card"></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about-section container-fluid py-5" id="about">
+    <div class="container about-content">
+      <div class="section-title">
+        <h2>About BIGSNEM FURNITURES</h2>
+      </div>
+      <p>BIGSNEM FURNITURES provides quality furniture designed for homes, offices and modern spaces. We pride ourselves on exceptional craftsmanship, durability, and contemporary designs tailored for elegance.</p>
+      <a href="products.html" class="btn btn-gold">Explore Collection</a>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="container" id="contact">
+    <div class="section-title">
+      <h2>Get In Touch</h2>
+      <p>We're ready to answer your inquiries and build custom orders</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>BIGSNEM FURNITURES</h3>
+        <p><strong>Phone / WhatsApp:</strong><br>+2349072598780</p>
+        <p><strong>Location:</strong><br>Nigeria</p>
+        <a href="https://wa.me/2349072598780?text=Hello%20BIGSNEM%20FURNITURES,%20I%20have%20an%20inquiry." target="_blank" class="btn btn-gold">Chat on WhatsApp</a>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" id="contactName" class="form-control" required placeholder="Enter your name">
+        </div>
+        <div class="form-group">
+          <label>Phone or Email</label>
+          <input type="text" id="contactContact" class="form-control" required placeholder="Enter phone or email">
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea id="contactMessage" class="form-control" required placeholder="What furniture are you looking for?"></textarea>
+        </div>
+        <button type="submit" class="btn btn-gold">Send via WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>BIGSNEM FURNITURES</h4>
+        <p style="color: var(--text-muted); font-size: 0.9rem;">Redefining comfort and elegance in Nigerian homes and offices.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+2349072598780">+2349072598780</a></li>
+          <li><a href="https://wa.me/2349072598780" target="_blank">WhatsApp Chat</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 BIGSNEM FURNITURES. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Search Modal -->
+  <div class="search-modal" id="searchModal">
+    <div class="search-header">
+      <a href="index.html" class="logo">BIGSNEM <span>FURNITURES</span></a>
+      <button class="search-close" id="searchCloseBtn">&times;</button>
+    </div>
+    <div class="search-input-wrapper">
+      <input type="text" id="searchInput" placeholder="Search furniture by name, category, or description...">
+    </div>
+    <div class="search-results-container" id="searchResults"></div>
+  </div>
+
+  <script type="module" src="js/index.js"></script>
+</body>
 </html>
